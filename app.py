@@ -34,7 +34,7 @@ except FileNotFoundError:
     )
     st.stop()
 except Exception as e:
-    st.error(f"Model loading error: {e}")
+    st.error(f"MODEL ERROR: {type(e).__name__}: {e}")
     st.stop()
 
 st.subheader("Passenger Information")
