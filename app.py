@@ -33,8 +33,8 @@ except FileNotFoundError:
         "model.joblib and features.joblib."
     )
     st.stop()
-except Exception:
-    st.error("Unable to load the model. Please check the model files.")
+except Exception as e:
+    st.error(f"Model loading error: {e}")
     st.stop()
 
 st.subheader("Passenger Information")
